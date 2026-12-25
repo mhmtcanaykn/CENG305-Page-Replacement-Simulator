@@ -1,0 +1,74 @@
+FIFO, 2 frames
+ Ref | F0  F1  | Fault
+   1 |  1   -  | F
+   2 |  1   2  | F
+  1w |  1*  2  | -
+   3 |  3   2  | FW
+   2 |  3   2  | -
+   4 |  3   4  | F
+   5 |  5   4  | F
+  4w |  5   4* | -
+   1 |  5   1  | FW
+   3 |  3   1  | F
+   2 |  3   2  | F
+Page faults: 8, write-backs: 2
+
+LRU, 2 frames
+ Ref | F0  F1  | Fault
+   1 |  1   -  | F
+   2 |  1   2  | F
+  1w |  1*  2  | -
+   3 |  1*  3  | F
+   2 |  2   3  | FW
+   4 |  2   4  | F
+   5 |  5   4  | F
+  4w |  5   4* | -
+   1 |  1   4* | F
+   3 |  1   3  | FW
+   2 |  2   3  | F
+Page faults: 9, write-backs: 2
+
+OPT, 2 frames
+ Ref | F0  F1  | Fault
+   1 |  1   -  | F
+   2 |  1   2  | F
+  1w |  1*  2  | -
+   3 |  3   2  | FW
+   2 |  3   2  | -
+   4 |  3   4  | F
+   5 |  5   4  | F
+  4w |  5   4* | -
+   1 |  1   4* | F
+   3 |  3   4* | F
+   2 |  2   4* | F
+Page faults: 8, write-backs: 1
+
+CLOCK, 2 frames
+ Ref | F0  F1  | Fault
+   1 |  1   -  | F
+   2 |  1   2  | F
+  1w |  1*  2  | -
+   3 |  3   2  | FW
+   2 |  3   2  | -
+   4 |  3   4  | F
+   5 |  5   4  | F
+  4w |  5   4* | -
+   1 |  5   1  | FW
+   3 |  3   1  | F
+   2 |  3   2  | F
+Page faults: 8, write-backs: 2
+
+AGING, 2 frames, T = 2
+ Ref | F0  F1  | Fault
+   1 |  1   -  | F
+   2 |  1   2  | F
+  1w |  1*  2  | -
+   3 |  3   2  | FW
+   2 |  3   2  | -
+   4 |  3   4  | F
+   5 |  5   4  | F
+  4w |  5   4* | -
+   1 |  1   4* | F
+   3 |  3   4* | F
+   2 |  3   2  | FW
+Page faults: 8, write-backs: 2

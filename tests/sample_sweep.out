@@ -1,0 +1,11 @@
+Page faults
+Frames |  FIFO |   LRU |   OPT | CLOCK | AGING
+     2 |    11 |    11 |     9 |    11 |    11
+     3 |    11 |    10 |     7 |     8 |     9
+     4 |     6 |     6 |     5 |     6 |     7
+
+Write-backs
+Frames |  FIFO |   LRU |   OPT | CLOCK | AGING
+     2 |     3 |     3 |     2 |     3 |     3
+     3 |     3 |     3 |     2 |     2 |     2
+     4 |     2 |     1 |     1 |     2 |     0

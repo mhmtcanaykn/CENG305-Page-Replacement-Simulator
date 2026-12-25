@@ -1,0 +1,68 @@
+Invalid input files
+
+> java PageSim bad_1001_references.txt
+Error: too many references: 1001 (at most 1000)
+(exit code 1)
+
+> java PageSim bad_frames.txt
+Error: number of frames must be from 1 to 20: 21
+(exit code 1)
+
+> java PageSim bad_no_string.txt
+Error: the reference string is missing
+(exit code 1)
+
+> java PageSim bad_not_integer.txt
+Error: tick interval T is not an integer: 'two'
+(exit code 1)
+
+> java PageSim bad_page.txt
+Error: page number must be from 0 to 99: 100
+(exit code 1)
+
+> java PageSim bad_reference.txt
+Error: invalid reference: '4W'
+(exit code 1)
+
+> java PageSim bad_tick.txt
+Error: tick interval T must be from 1 to 1000: 0
+(exit code 1)
+
+> java PageSim missing.txt
+Error: cannot read the file 'missing.txt'
+(exit code 1)
+
+Invalid command lines
+
+> java PageSim
+Error: no input file; usage: java PageSim input.txt [--sweep MIN MAX]
+(exit code 1)
+
+> java PageSim sample.txt --sweep
+Error: --sweep needs exactly two numbers, MIN and MAX
+(exit code 1)
+
+> java PageSim sample.txt --sweep 5 2
+Error: MIN (5) is larger than MAX (2)
+(exit code 1)
+
+> java PageSim sample.txt --sweep 0 4
+Error: MIN must be from 1 to 20: 0
+(exit code 1)
+
+> java PageSim sample.txt --sweep 1 x
+Error: MAX is not an integer: 'x'
+(exit code 1)
+
+> java PageSim sample.txt --trace
+Error: unknown option: --trace
+(exit code 1)
+
+> java PageSim sample.txt --sweep 1 2 3
+Error: --sweep needs exactly two numbers, MIN and MAX
+(exit code 1)
+
+> java PageSim --sweep 1 2
+Error: the first argument must be the input file: --sweep
+(exit code 1)
+

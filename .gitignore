@@ -1,0 +1,6 @@
+# compiled files
+*.class
+*.jar
+
+# archives
+*.zip
